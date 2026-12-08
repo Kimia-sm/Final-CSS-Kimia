@@ -206,7 +206,7 @@ img {
 .search-bar {
   display: flex;
   width: 100%;
-  max-width: 25rem;
+  max-width: 20rem;
   gap: 10px;
   margin: 0;
   transition: border-color var(--motion-normal),
