@@ -776,7 +776,7 @@ img {
 }
 
 .contact-copy img {
-  color: #591E0F;
+  color: var(--color-brand);
   width: 24px;
   height: 24px;
   object-fit: contain;
